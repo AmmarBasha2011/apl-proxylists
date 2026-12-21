@@ -1,0 +1,20 @@
+{
+  "name": "proxylists",
+  "package": "proxylists",
+  "version": "1.0.0",
+  "title": "مكتبة proxylists للغة APL",
+  "description": "مكتبة proxylists للغة APL. كلمات عربية للغة APL تلف حزمة proxylists.",
+  "entry": "proxylists_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "proxylists"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "proxylists"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-proxylists"
+}
